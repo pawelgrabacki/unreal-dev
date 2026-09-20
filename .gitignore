@@ -1,0 +1,63 @@
+# ===============================================================
+# Unreal Engine .gitignore
+#
+# RENAME THIS FILE TO:  .gitignore   (with the leading dot)
+# Place it next to your .uproject file.
+#
+# Keeps:  Config/  Content/  Source/  *.uproject  *.uplugin
+# Drops:  everything the engine or Visual Studio regenerates
+# ===============================================================
+
+# --- Engine generated / regenerable ---
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# --- Plugin build output (plugin Source/Content stay tracked) ---
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# --- Visual Studio ---
+.vs/
+.vsconfig
+*.sln
+*.slnx
+*.suo
+*.sdf
+*.opensdf
+*.opendb
+*.VC.db
+*.VC.opendb
+*.vcxproj
+*.vcxproj.user
+*.vcxproj.filters
+*.sln.DotSettings.user
+
+# --- Rider / VS Code / Xcode ---
+.idea/
+.vscode/
+*.xcodeproj/
+*.xcworkspace/
+*.DotSettings.user
+
+# --- Packaged output ---
+Packaged/
+Archive/
+*.pdb
+*.ipa
+*.apk
+*.aab
+
+# --- OS cruft ---
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# ===============================================================
+# NOTE ON AUTOMATION_*.sln
+# Unreal generates an extra "Automation_<project>.sln" alongside
+# the main one. Both are covered by the *.sln / *.slnx rules above.
+# ===============================================================
