@@ -15,7 +15,8 @@ public:
 
 	//Text printed on BeginPlay. Editable per-instance in the Details panel.
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Hello")
-	FString Message = TEXT(" HI  form pawgr YSLAB/RESIMO \n 1.11.2026");
+	FString Message = TEXT(" Hi, pawgr form YSLAB/RESIMO here 1.11.2026");
+	FString Details = TEXT(" its just test for now");
 
 	//draw the message on scree
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Hello")
