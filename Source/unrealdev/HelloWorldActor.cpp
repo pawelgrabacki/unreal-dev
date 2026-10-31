@@ -25,10 +25,16 @@ void AHelloWorldActor::BeginPlay()
 	if (bShowOnScreen && GEngine)
 	{
 		GEngine->AddOnScreenDebugMessage(
-			-1,                 // key: -1 means "never overwrite, always add new"
-			5.0f,               // seconds to display
-			FColor::Cyan,
-			Message
+			3,                 // key: -1 means "never overwrite, always add new"
+			200.0f,               // seconds to display
+			FColor::Blue,
+			Message,
+			true,
+			FVector2D(2.f, 2.f)
+					
+									
+
+
 		);
 	}
 }
