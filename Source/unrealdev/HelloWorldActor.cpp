@@ -35,12 +35,12 @@ void AHelloWorldActor::BeginPlay()
 		);
 
 		GEngine->AddOnScreenDebugMessage(
-				2,                 
-				200.0f,               
-				FColor::Red,
-				Details,
-				true,
-				FVector2D(2.f, 2.f)
+			2,                 
+			200.0f,               
+			FColor::Red,
+			Details,
+			true,
+			FVector2D(1.f, 1.f)
 					
 									
 
