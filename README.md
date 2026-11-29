@@ -1,4 +1,4 @@
-# Unrealdev
+# unrealdev
 
 Unreal Engine 5 sandbox for projects, prototypes and experiments.
 
@@ -12,7 +12,7 @@ Unreal Engine 5 sandbox for projects, prototypes and experiments.
 
 ```bash
 git lfs install   # once per machine
-git clone <repo-url>
+git clone https://github.com/pawelgrabacki/unrealdev.git
 cd unrealdev
 git lfs pull
 ```
@@ -49,7 +49,7 @@ unrealdev/
 
 ## Releases
 
-Test builds are published on the repo's **Releases** page as they're made. Packaged builds aren't committed to the repo.
+Test builds are published on the [Releases](https://github.com/pawelgrabacki/unrealdev/releases) page as they're made. Packaged builds aren't committed to the repo.
 
 ## Changelog and devlog
 
