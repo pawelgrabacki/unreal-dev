@@ -2,6 +2,8 @@
 
 Unreal Engine 5 sandbox for projects, prototypes and experiments.
 
+- [DEVLOG.md](DEVLOG.md): development notes and progress
+
 ## Requirements
 
 - Unreal Engine 5.x (Epic Games Launcher)
@@ -51,10 +53,9 @@ unrealdev/
 
 Test builds are published on the [Releases](https://github.com/pawelgrabacki/unrealdev/releases) page as they're made. Packaged builds aren't committed to the repo.
 
-## Changelog and devlog
-
+## Changelog 
 - [CHANGELOG.md](CHANGELOG.md): version history
-- [DEVLOG.md](DEVLOG.md): development notes and progress
+
 
 ## License
 
